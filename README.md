@@ -1,4 +1,4 @@
-# Brew & Bite — Assignment 2: Styling, Input and Forms
+# Brew & Bite - Assignment 2: Styling, Input and Forms
 
 **Student:** Fares Salem Basaleh · **Course:** Mobile Application Development · **Section:** 250
 **Learning outcomes:** CLO2, CLO3, CLO4
@@ -59,11 +59,11 @@ dart run bin/dart_problems.dart  # Assignment 1, Part 1 console output
 
 Captured from the running app (release web build, 390 × 844 phone viewport). Dark mode screenshots were captured with the system set to dark, so the app is following `ThemeMode.system`.
 
-| Light — Profile | Light — Menu | Light — Registration |
+| Light - Profile | Light - Menu | Light - Registration |
 |---|---|---|
 | <img src="screenshots/light_profile.png" width="230"> | <img src="screenshots/light_catalog.png" width="230"> | <img src="screenshots/light_register.png" width="230"> |
 
-| Dark — Profile | Dark — Menu | Dark — Registration |
+| Dark - Profile | Dark - Menu | Dark - Registration |
 |---|---|---|
 | <img src="screenshots/dark_profile.png" width="230"> | <img src="screenshots/dark_catalog.png" width="230"> | <img src="screenshots/dark_register.png" width="230"> |
 
